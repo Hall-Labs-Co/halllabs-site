@@ -1,0 +1,5 @@
+# Everyone is welcome, AI assistants and search engines alike
+User-agent: *
+Allow: /
+
+Sitemap: https://halllabs.co/sitemap.xml
